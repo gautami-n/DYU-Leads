@@ -4568,50 +4568,6 @@
     "_treatment": "Emsella"
   },
   {
-    "id": "1100851152440340",
-    "date": "06 Sep 2026, 10:44 PM",
-    "date_ts": "2026-09-06",
-    "_campaign_id": "120240844142230425",
-    "What concerns are you facing?": "Erectile Dysfunction / Low Stamina",
-    "Name": "lndradev Turi",
-    "Phone": "+917676823492",
-    "_form_name": "Emsella, men - July",
-    "_treatment": "Emsella"
-  },
-  {
-    "id": "1081078964415963",
-    "date": "06 Sep 2026, 10:31 PM",
-    "date_ts": "2026-09-06",
-    "_campaign_id": "120240844142230425",
-    "What concerns are you facing?": "Post-surgery or recovery support",
-    "Name": "Santhosh B",
-    "Phone": "+917483433885",
-    "_form_name": "Emsella, men - July",
-    "_treatment": "Emsella"
-  },
-  {
-    "id": "1039298355390670",
-    "date": "06 Sep 2026, 07:23 PM",
-    "date_ts": "2026-09-06",
-    "_campaign_id": "120240844142230425",
-    "What concerns are you facing?": "Post-surgery or recovery support",
-    "Name": "periye thambi",
-    "Phone": "+919655339585",
-    "_form_name": "Emsella, men - July",
-    "_treatment": "Emsella"
-  },
-  {
-    "id": "1783709335988581",
-    "date": "06 Sep 2026, 07:07 PM",
-    "date_ts": "2026-09-06",
-    "_campaign_id": "120240844142230425",
-    "What concerns are you facing?": "Weak pelvic/core muscles",
-    "Name": "Venkatesh S",
-    "Phone": "+916363928767",
-    "_form_name": "Emsella, men - July",
-    "_treatment": "Emsella"
-  },
-  {
     "id": "2626573784462162",
     "date": "23 Sep 2026, 01:08 PM",
     "date_ts": "2026-09-23",
@@ -5186,20 +5142,6 @@
     "_treatment": "Baby Spa"
   },
   {
-    "id": "1740016263887541",
-    "date": "07 Sep 2026, 12:12 AM",
-    "date_ts": "2026-09-07",
-    "_campaign_id": "120244611187610425",
-    "Has your baby experienced a Baby Spa or Hydrotherapy before?": "No, first time",
-    "Name": "Dhanalakshmi R Nedunchezhian",
-    "When would you like to visit?": "Next Week",
-    "What is your baby's age?": "0-3 Months",
-    "Our Baby Spa is in HSR Layout. Are you comfortable travelling here?": "No, it is too far",
-    "Phone": "+919008473130",
-    "_form_name": "Baby Spa Jun 2026 OTP-copy",
-    "_treatment": "Baby Spa"
-  },
-  {
     "id": "1078683274778427",
     "date": "23 Sep 2026, 12:23 AM",
     "date_ts": "2026-09-23",
@@ -5640,18 +5582,6 @@
     "Phone": "+919900856867",
     "Have you had any skin treatment done before?": "No",
     "Which area would you like treat?": "Face tightening & lifting",
-    "_form_name": "Morpheus 8- April",
-    "_treatment": "Morpheus8"
-  },
-  {
-    "id": "2565951180585161",
-    "date": "06 Sep 2026, 09:54 PM",
-    "date_ts": "2026-09-06",
-    "_campaign_id": "120244384544260425",
-    "Have you had any skin treatment done before?": "No",
-    "Which area would you like treat?": "Face tightening & lifting",
-    "Name": "reddy- komala",
-    "Phone": "+919019159655",
     "_form_name": "Morpheus 8- April",
     "_treatment": "Morpheus8"
   },
