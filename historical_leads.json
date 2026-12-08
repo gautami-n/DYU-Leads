@@ -4983,48 +4983,6 @@
     "_treatment": "Baby Spa"
   },
   {
-    "id": "1375414840894377",
-    "date": "09 Sep 2026, 04:20 PM",
-    "date_ts": "2026-09-09",
-    "_campaign_id": "120244611187610425",
-    "Has your baby experienced a Baby Spa or Hydrotherapy before?": "No, first time",
-    "Our Baby Spa is in HSR Layout. Are you comfortable travelling here?": "No, it is too far",
-    "Name": "syed Bilal",
-    "What is your baby's age?": "6-12 Months",
-    "When would you like to visit?": "Next Week",
-    "Phone": "+917829121720",
-    "_form_name": "Baby Spa Jun 2026 OTP-copy",
-    "_treatment": "Baby Spa"
-  },
-  {
-    "id": "1407751644653894",
-    "date": "09 Sep 2026, 12:43 PM",
-    "date_ts": "2026-09-09",
-    "_campaign_id": "120244611187610425",
-    "Has your baby experienced a Baby Spa or Hydrotherapy before?": "No, first time",
-    "Our Baby Spa is in HSR Layout. Are you comfortable travelling here?": "Yes, I can travel",
-    "Name": "snehil prakash",
-    "What is your baby's age?": "6-12 Months",
-    "When would you like to visit?": "This Week",
-    "Phone": "+919015248838",
-    "_form_name": "Baby Spa Jun 2026 OTP-copy",
-    "_treatment": "Baby Spa"
-  },
-  {
-    "id": "1386793223603848",
-    "date": "09 Sep 2026, 11:32 AM",
-    "date_ts": "2026-09-09",
-    "_campaign_id": "120244611187610425",
-    "Has your baby experienced a Baby Spa or Hydrotherapy before?": "No, first time",
-    "Our Baby Spa is in HSR Layout. Are you comfortable travelling here?": "Yes, I can travel",
-    "Name": "Krishnaveni D",
-    "What is your baby's age?": "1-2 Years",
-    "When would you like to visit?": "This Week",
-    "Phone": "+918553980877",
-    "_form_name": "Baby Spa Jun 2026 OTP-copy",
-    "_treatment": "Baby Spa"
-  },
-  {
     "id": "1078683274778427",
     "date": "23 Sep 2026, 12:23 AM",
     "date_ts": "2026-09-23",
@@ -5361,42 +5319,6 @@
     "_treatment": "Morpheus8"
   },
   {
-    "id": "952186363887647",
-    "date": "09 Sep 2026, 10:45 PM",
-    "date_ts": "2026-09-09",
-    "_campaign_id": "120244384544260425",
-    "Have you had any skin treatment done before?": "Yes",
-    "Which area would you like treat?": "Face tightening & lifting",
-    "Name": "anwar",
-    "Phone": "+918095097885",
-    "_form_name": "Morpheus 8- April",
-    "_treatment": "Morpheus8"
-  },
-  {
-    "id": "1776955513357864",
-    "date": "09 Sep 2026, 09:44 PM",
-    "date_ts": "2026-09-09",
-    "_campaign_id": "120244384544260425",
-    "Name": "Vasanthkumar B R Rvasntha",
-    "Phone": "+919663301418",
-    "Have you had any skin treatment done before?": "Yes",
-    "Which area would you like treat?": "Face tightening & lifting",
-    "_form_name": "Morpheus 8- April",
-    "_treatment": "Morpheus8"
-  },
-  {
-    "id": "27430266279981914",
-    "date": "09 Sep 2026, 11:36 AM",
-    "date_ts": "2026-09-09",
-    "_campaign_id": "120244384544260425",
-    "Have you had any skin treatment done before?": "Yes",
-    "Which area would you like treat?": "Face tightening & lifting",
-    "Name": "feru4u2003@gamil.com",
-    "Phone": "+919148875355",
-    "_form_name": "Morpheus 8- April",
-    "_treatment": "Morpheus8"
-  },
-  {
     "id": "1384736350310043",
     "date": "23 Sep 2026, 02:23 PM",
     "date_ts": "2026-09-23",
@@ -5631,34 +5553,6 @@
     "Have you tried any body contouring treatments before?": "No",
     "When are you looking to start treatment?": "Just exploring",
     "Are you comfortable visiting our clinic in HSR Layout?": "Yes",
-    "_form_name": "Emsculpt- March",
-    "_treatment": "Emsculpt Neo"
-  },
-  {
-    "id": "1438526431706026",
-    "date": "09 Sep 2026, 07:18 PM",
-    "date_ts": "2026-09-09",
-    "_campaign_id": "120242744570510425",
-    "Which area would you like to target?": "Abdomen",
-    "Have you tried any body contouring treatments before?": "Yes",
-    "When are you looking to start treatment?": "Immediately",
-    "Are you comfortable visiting our clinic in HSR Layout?": "Yes",
-    "Name": "Solo Lukcy",
-    "Phone": "+918217265681",
-    "_form_name": "Emsculpt- March",
-    "_treatment": "Emsculpt Neo"
-  },
-  {
-    "id": "1030777166615342",
-    "date": "09 Sep 2026, 07:14 PM",
-    "date_ts": "2026-09-09",
-    "_campaign_id": "120242744570510425",
-    "Which area would you like to target?": "Abdomen",
-    "Have you tried any body contouring treatments before?": "No",
-    "When are you looking to start treatment?": "Immediately",
-    "Are you comfortable visiting our clinic in HSR Layout?": "Yes",
-    "Name": "Saif_Travelgram",
-    "Phone": "+919606919191",
     "_form_name": "Emsculpt- March",
     "_treatment": "Emsculpt Neo"
   }
